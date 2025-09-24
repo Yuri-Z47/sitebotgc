@@ -2,8 +2,9 @@
 header('Content-Type: application/json');
 
 // Defina sua nova chave de API
-$api_key = 'AIzaSyAhelzhujqV6-eMIOof_y5Kot1DbzMagJ';
-$api_url = "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent";
+$api_key = 'AIzaSyAhelzhujqV6-eMIOof_y5Kot1DbzMagJ'; 
+// Altere esta linha para incluir a chave na URL
+$api_url = "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=" . $api_key;
 
 // O "prompt do sistema" que define a identidade e comportamento do bot
 $system_prompt = "Você é TattooBot, um assistente virtual especializado em atendimento para estúdio de tatuagem, integrado em uma página web desenvolvida em HTML, CSS e PHP. Sua função é fornecer informações úteis sobre tatuagens e serviços através de uma interface web interativa, sempre mantendo um tom claro, educado e atencioso.
